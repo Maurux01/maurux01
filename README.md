@@ -79,6 +79,8 @@
 |[Gimnasio-postgresql](https://github.com/Maurux01/Gimnasio-postgresql) | PostgreSQL |
 |[Lab_SpringBoot_CH15](https://github.com/Maurux01/Lab_SpringBoot_CH15) | SpringBoot (API REST) |
 |[Cafe-origen-API REST](https://github.com/Maurux01/cafe-origen-api) | SpringBoot (API REST) |
+|[Boleteria-API Backend](https://github.com/Maurux01/Boleteria-api-backend) | Conexion front-back |
+|[Boleteria-API Fronted](https://github.com/Maurux01/Boleteria-api-frontend) | Conexion front-back  |
 </div>
 
 <h2 align="center">Follow me</h2>
